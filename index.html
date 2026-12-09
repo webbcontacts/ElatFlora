@@ -3,19 +3,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ELAT FLORA — Florărie în Chișinău · Contacte</title>
-<meta name="description" content="ELAT FLORA, florărie în Chișinău, Bulevardul Decebal 99. Telefon +373 680 28 808, hartă și recenzii Google.">
+<meta name="description" content="ELAT FLORA, florărie în Chișinău, Bulevardul Decebal 99. Telefon +373 680 28 808. Lasă o recenzie pe Google.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ro_RO">
 <meta property="og:title" content="ELAT FLORA — Florărie în Chișinău">
-<meta property="og:description" content="Bulevardul Decebal 99, Chișinău · +373 680 28 808 · recenzii Google.">
+<meta property="og:description" content="Bulevardul Decebal 99, Chișinău · +373 680 28 808.">
 <meta name="geo.region" content="MD-CU">
 <meta name="geo.placename" content="Chișinău">
 <meta name="geo.position" content="46.9904856;28.858863">
 <meta name="ICBM" content="46.9904856, 28.858863">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Florist","name":"ELAT FLORA","telephone":"+37368028808",
+{"@context":"https://schema.org","@type":"Florist","name":"ELAT FLORA","telephone":"+37368028808","sameAs":["https://www.facebook.com/share/1FFPEgPx4E/","https://www.instagram.com/elat_flora"],
  "address":{"@type":"PostalAddress","streetAddress":"Bulevardul Decebal 99","addressLocality":"Chișinău","postalCode":"MD-2038","addressCountry":"MD"},
  "geo":{"@type":"GeoCoordinates","latitude":46.9904856,"longitude":28.858863},
  "hasMap":"https://www.google.com/maps/search/?api=1&query=ELAT-FLORA&query_place_id=ChIJBUQnp7R5yUARDYpsKtIVnPc"}
@@ -109,71 +109,12 @@ body{font:300 16px/1.45 var(--font);-webkit-font-smoothing:antialiased;-webkit-t
 .pill.p:hover{background:#1d4a33}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
 .pill:focus-visible{border-radius:999px}
-
-.more{display:inline-flex;flex-direction:column;align-items:center;gap:6px;margin-top:10px;color:var(--mute);text-decoration:none;font:500 10px/1 var(--font);letter-spacing:.3em;text-transform:uppercase}
-.more svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;animation:nudge 2.2s ease-in-out infinite}
-@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.pill .st{width:14px;height:14px;margin-right:8px;fill:currentColor}
 
 /* Apariție treptată */
-.js .stg,.js .rv{opacity:0}
+.js .stg{opacity:0}
 .js .stg.in{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
-.js .rv.in{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
 @keyframes rise{from{opacity:0;transform:translateY(8px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
-
-/* ---------- Secțiuni: adresă și recenzii ---------- */
-.blk{width:100%;max-width:980px;margin:0 auto;padding:clamp(48px,9vw,84px) max(18px,env(safe-area-inset-left,0px)) 0}
-.bh{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:26px}
-.bh h2{margin:0;font:800 clamp(22px,4.6vw,34px)/1.12 "Montserrat",var(--font);letter-spacing:.01em;text-transform:uppercase}
-
-.locgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px;align-items:stretch}
-.addr{font-style:normal;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.addr .big{margin:0;font:600 clamp(20px,3.4vw,26px)/1.2 var(--font);letter-spacing:.01em;color:var(--ink)}
-.addr p{margin:0;color:var(--mute);font-weight:400}
-.addr .coord{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.addr .act{justify-content:flex-start;margin-top:10px}
-.map{position:relative;min-height:300px;border-radius:28px;overflow:hidden;border:1px solid var(--line);background:#e9efe9;box-shadow:0 18px 40px rgba(15,42,29,.14)}
-.mapfb{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;text-align:center;color:var(--ink);
- background:
-  linear-gradient(rgba(15,42,29,.07) 1px,transparent 1px) 0 0/44px 44px,
-  linear-gradient(90deg,rgba(15,42,29,.07) 1px,transparent 1px) 0 0/44px 44px,
-  radial-gradient(70% 70% at 50% 45%,#f4f8f4,#dfe8e0)}
-.mapfb svg{width:54px;height:54px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;animation:bob 2.6s ease-in-out infinite}
-.mapfb .ring{position:absolute;left:50%;top:50%;width:70px;height:70px;margin:-8px 0 0 -35px;border-radius:50%;border:2px solid var(--neon);opacity:0;animation:ping 2.6s ease-out infinite}
-.mapfb .ring.b{animation-delay:1.3s}
-.mapfb b{font:800 11px/1 "Montserrat",var(--font);letter-spacing:.24em;text-transform:uppercase}
-.mapfb span{font-size:13px;color:var(--mute)}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes ping{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.2);opacity:0}}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .8s var(--ease)}
-.map iframe.ok{opacity:1}
-
-.sum{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:-6px 0 22px}
-.sum .avg{font:800 40px/1 "Montserrat",var(--font)}
-.sum .cnt{font-size:13px;color:var(--mute)}
-.stars{display:inline-flex;gap:2px;vertical-align:middle}
-.stars svg{width:18px;height:18px;fill:currentColor;color:var(--neon)}
-.stars svg.off{color:rgba(255,255,255,.22)}
-.sum .stars svg{width:22px;height:22px;color:var(--ink)}
-.sum .stars svg.off{color:rgba(15,42,29,.18)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:0 0 26px;padding:0;list-style:none}
-.card{display:flex;flex-direction:column;gap:12px;padding:22px 22px 20px;border-radius:24px;background:var(--ink);color:#fff;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
-.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 18px 34px rgba(15,42,29,.28)}
-.who{display:flex;align-items:center;gap:12px;min-width:0}
-.av{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:#1d4a33;color:var(--neon);font:800 15px/1 "Montserrat",var(--font)}
-.av img{width:100%;height:100%;object-fit:cover;display:block}
-.who b{display:block;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.who a{color:inherit;text-decoration:none}
-.who small{display:block;font-size:12px;color:rgba(255,255,255,.6);margin-top:2px}
-.card p{margin:0;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.88);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;line-clamp:6}
-.card p.open{-webkit-line-clamp:unset;line-clamp:unset;display:block}
-.card button.more2{align-self:flex-start;padding:0;border:0;background:none;color:var(--neon);font:500 11px/1 var(--font);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
-.empty{margin:0 0 22px;max-width:56ch;color:var(--mute);font-weight:400}
-.attr{margin:14px 0 0;font-size:12px;color:var(--mute)}
-.blk .act{justify-content:flex-start}
-
-.foot{width:100%;max-width:980px;margin:0 auto;padding:clamp(48px,9vw,72px) max(18px,env(safe-area-inset-left,0px)) calc(40px + env(safe-area-inset-bottom,0px));
- display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;color:var(--mute);font-size:12px;letter-spacing:.08em}
-.foot b{color:var(--ink);font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 
 #skip,#hint{position:fixed;left:50%;transform:translateX(-50%);font:10px/1 var(--font);letter-spacing:.3em;text-transform:uppercase;color:rgba(15,42,29,.55);background:none;border:0;opacity:0;white-space:nowrap}
 #skip{bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:12px;cursor:pointer;transition:opacity .6s;pointer-events:none}
@@ -183,16 +124,14 @@ body{font:300 16px/1.45 var(--font);-webkit-font-smoothing:antialiased;-webkit-t
  transition:opacity .4s var(--ease),transform .5s var(--ease)}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 
-@media (max-width:760px){.locgrid{grid-template-columns:1fr}.map{min-height:260px;order:2}}
-@media (max-width:560px){.row{flex-direction:column;align-items:center}.row a.ct{min-width:270px}.pill{padding:0 18px}.bh{align-items:flex-start}}
+@media (max-width:560px){.row{flex-direction:column;align-items:center}.row a.ct{min-width:270px}.pill{padding:0 18px}}
 @media (prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  .js .logo,.js .logo.in,.js .logo.lift{opacity:1;transform:none;transition:none}
  .logo.in .letters,.logo.in::before{animation:none!important}
  .js .lg{transform:none;opacity:1}.js .lfill{opacity:1}.js .lout,.js .rib,.js .vn{stroke-dashoffset:0}
  .logo.in .lg,.logo.in .lfill,.logo.in .lout,.logo.in .rib,.logo.in .vn,.logo.in .ls,.logo.in .pulse,.logo.in .pulse-g,.logo.flutter .lf{animation:none!important}
- .js .stg,.js .rv{opacity:1}.js .stg.in,.js .rv.in{animation:none}.v{transition:none}
- .more svg,.mapfb svg,.mapfb .ring{animation:none}}
+ .js .stg{opacity:1}.js .stg.in{animation:none}.v{transition:none}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="st" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></symbol></svg>
@@ -223,52 +162,17 @@ body{font:300 16px/1.45 var(--font);-webkit-font-smoothing:antialiased;-webkit-t
  <section class="contacts" id="contacts" aria-label="Contacte">
   <ul class="row">
    <li class="stg"><a class="ct" id="cTel" href="tel:+37368028808"><span class="em" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="pe" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="tx"><b class="tag">Telefon</b><span class="v" data-f="phoneShow">+373 680 28 808</span></span></a></li>
+   <li class="stg"><a class="ct" href="https://www.facebook.com/share/1FFPEgPx4E/" target="_blank" rel="noopener noreferrer"><span class="em" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 21v-8h2.7l.5-3.3h-3.2V7.6c0-1 .4-1.6 1.7-1.6h1.6V3.2C17.1 3.1 16.2 3 15.2 3c-2.5 0-4.2 1.5-4.2 4.2v2.5H8.3V13H11v8z"/></svg></span><span class="tx"><b class="tag">Facebook</b><span class="v">ELAT FLORA</span></span></a></li>
+   <li class="stg"><a class="ct" href="https://www.instagram.com/elat_flora" target="_blank" rel="noopener noreferrer"><span class="em" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.2" cy="6.8" r=".6"/></svg></span><span class="tx"><b class="tag">Instagram</b><span class="v">@elat_flora</span></span></a></li>
   </ul>
   <div class="act">
    <a class="pill p stg" id="pCall" href="tel:+37368028808">Sună</a>
-   <button class="pill stg" type="button" id="vcfBtn">Salvează contactul</button>
    <button class="pill stg" type="button" id="copyBtn">Copiază numărul</button>
+   <a class="pill stg" id="reviewLink" href="#" target="_blank" rel="noopener noreferrer"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><use href="#st"/></svg>Lasă o recenzie</a>
   </div>
-  <a class="more stg" href="#adresa">Adresă și recenzii<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
  </section>
  <div id="hint">Atinge logoul pentru a repeta</div>
 </section>
-
-<section class="blk rv" id="adresa" aria-labelledby="locH">
- <header class="bh"><b class="tag">Locație</b><h2 id="locH">Ne găsești în Chișinău</h2></header>
- <div class="locgrid">
-  <address class="addr">
-   <p class="big" data-f="street">Bulevardul Decebal 99</p>
-   <p><span data-f="zipCity">MD-2038 Chișinău</span><br><span data-f="country">Republica Moldova</span></p>
-   <p class="coord" data-f="coordTxt">46.99049° N · 28.85886° E</p>
-   <div class="act">
-    <a class="pill p" id="pMap" href="#" target="_blank" rel="noopener noreferrer">Deschide harta</a>
-    <a class="pill" id="pRoute2" href="#" target="_blank" rel="noopener noreferrer">Rută</a>
-   </div>
-  </address>
-  <div class="map" id="mapBox">
-   <div class="mapfb" aria-hidden="true"><i class="ring"></i><i class="ring b"></i>
-    <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg>
-    <b>ELAT FLORA</b><span data-f="addrShort">Bd. Decebal 99, Chișinău</span></div>
-   <iframe id="mapFrame" title="Harta: ELAT FLORA, Bulevardul Decebal 99, Chișinău" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-  </div>
- </div>
-</section>
-
-<section class="blk rv" id="recenzii" aria-labelledby="revH">
- <header class="bh"><b class="tag">Recenzii</b><h2 id="revH">Recenzii Google</h2></header>
- <div class="sum" id="revSum" hidden><span class="avg" id="revAvg"></span><span class="stars" id="revStars" role="img"></span><span class="cnt" id="revCnt"></span></div>
- <ul class="cards" id="revList"></ul>
- <p class="empty" id="revEmpty">Părerile clienților sunt pe Google Maps. Citește-le sau lasă-o pe a ta.</p>
- <div class="act">
-  <a class="pill p" id="pRev" href="#" target="_blank" rel="noopener noreferrer">Citește pe Google</a>
-  <a class="pill" id="pWrite" href="#" target="_blank" rel="noopener noreferrer">Scrie o recenzie</a>
- </div>
- <p class="attr" id="revAttr" hidden>Recenziile provin de la Google Maps.</p>
-</section>
-
-<footer class="foot"><span><b>ELAT FLORA</b> · Florărie</span><span>Bulevardul Decebal 99, MD-2038 Chișinău</span></footer>
-</main>
 
 <button id="skip" type="button">Sari peste</button>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -278,34 +182,13 @@ body{font:300 16px/1.45 var(--font);-webkit-font-smoothing:antialiased;-webkit-t
 'use strict';
 /* ===== DATE — modifică doar aici ===== */
 const C = {
-  name: 'ELAT FLORA',
   phone: '+37368028808', phoneShow: '+373 680 28 808',   // telefon
-  street: 'Bulevardul Decebal 99', zip: 'MD-2038', city: 'Chișinău', country: 'Republica Moldova',
-  lat: 46.9904856, lng: 28.858863,
-  placeId: 'ChIJBUQnp7R5yUARDYpsKtIVnPc',               // Google Maps (din linkul locației)
-  /* Recenzii Google. Două moduri:
-     1) live direct din Google: pune mai jos o cheie Places API (New), restricționată la domeniul tău;
-     2) manual: lipește recenziile reale în REVIEWS, de ex.
-        { author:'Nume', rating:5, text:'Textul recenziei', when:'acum o lună', url:'' }  */
-  googleKey: '',
-  reviews: [],
-  rating: null            // opțional, la modul manual: { value: 4.8, count: 23 }
+  placeId: 'ChIJBUQnp7R5yUARDYpsKtIVnPc'               // Google Maps (pentru butonul de recenzie)
 };
 /* ====================================== */
 const $ = s => document.querySelector(s);
-C.address = C.street + ', ' + C.zip + ' ' + C.city;
-C.addrShort = 'Bd. Decebal 99, ' + C.city;
-C.zipCity = C.zip + ' ' + C.city;
-C.coordTxt = C.lat.toFixed(5) + '° N · ' + C.lng.toFixed(5) + '° E';
-const digits = C.phone.replace(/\D/g, '');
-const place = C.name.replace(' ', '-') + ', ' + C.street + ', ' + C.city;
-const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place) + '&query_place_id=' + C.placeId;
-const routeUrl = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(place) + '&destination_place_id=' + C.placeId;
 $('#cTel').href = $('#pCall').href = 'tel:' + C.phone;
-$('#pMap').href = mapUrl;
-$('#pRoute2').href = routeUrl;
-$('#pRev').href = 'https://search.google.com/local/reviews?placeid=' + C.placeId;
-$('#pWrite').href = 'https://search.google.com/local/writereview?placeid=' + C.placeId;
+$('#reviewLink').href = 'https://search.google.com/local/writereview?placeid=' + C.placeId;
 document.querySelectorAll('[data-f]').forEach(n => { if (C[n.dataset.f] != null) n.textContent = C[n.dataset.f]; });
 
 const logo = $('#logo'), contacts = $('#contacts'), skip = $('#skip'), hint = $('#hint'), toastEl = $('#toast');
@@ -323,20 +206,6 @@ async function copy(text) {
   }
 }
 $('#copyBtn').addEventListener('click', () => copy(C.phoneShow));
-
-/* Salvează contactul în agendă (vCard) */
-$('#vcfBtn').addEventListener('click', () => {
-  const lines = ['BEGIN:VCARD', 'VERSION:3.0', 'N:;' + C.name + ';;;', 'FN:' + C.name, 'ORG:' + C.name,
-    'TEL;TYPE=CELL,VOICE:' + C.phone,
-    'ADR;TYPE=WORK:;;' + C.street + ';' + C.city + ';;' + C.zip + ';' + C.country,
-    'GEO:' + C.lat + ';' + C.lng, 'NOTE:Florărie', 'END:VCARD'];
-  try {
-    const url = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/vcard;charset=utf-8' }));
-    const a = document.createElement('a'); a.href = url; a.download = 'ELAT-FLORA.vcf';
-    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000);
-    toast('Contact pregătit pentru agendă');
-  } catch (e) { toast('Nu am putut genera contactul'); }
-});
 
 /* ---------- Intro: logo, frunză, contacte ---------- */
 let timers = [];
@@ -383,84 +252,6 @@ logo.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') 
 logo.tabIndex = 0; logo.setAttribute('role', 'button'); logo.setAttribute('aria-label', 'ELAT FLORA. Apasă pentru a reda animația.');
 if (document.readyState === 'complete') play(); else addEventListener('load', play);
 
-/* ---------- Apariție la derulare + harta încărcată la nevoie ---------- */
-const rv = Array.from(document.querySelectorAll('.rv'));
-const mapFrame = $('#mapFrame');
-function loadMap() {
-  if (mapFrame.src) return;
-  mapFrame.addEventListener('load', () => mapFrame.classList.add('ok'), { once: true });
-  mapFrame.src = 'https://maps.google.com/maps?q=' + C.lat + ',' + C.lng + '(' + encodeURIComponent(C.name.replace(' ', '-')) + ')&z=17&hl=ro&output=embed';
-}
-if ('IntersectionObserver' in window && !reduce) {
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('in'); if (e.target.id === 'adresa') loadMap(); io.unobserve(e.target);
-  }), { threshold: .12 });
-  rv.forEach(n => io.observe(n));
-} else { rv.forEach(n => n.classList.add('in')); loadMap(); }
-
-/* ---------- Recenzii Google ---------- */
-function stars(n, host) {
-  host.textContent = '';
-  for (let i = 1; i <= 5; i++) {
-    const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    if (i > Math.round(n)) s.setAttribute('class', 'off');
-    const u = document.createElementNS('http://www.w3.org/2000/svg', 'use'); u.setAttribute('href', '#st'); s.appendChild(u); host.appendChild(s);
-  }
-  host.setAttribute('aria-label', n + ' din 5 stele');
-}
-function renderReviews(list, summary, fromGoogle) {
-  const ul = $('#revList'); ul.textContent = '';
-  list.filter(r => r && r.text).forEach((r, i) => {
-    const li = document.createElement('li'); li.className = 'card';
-    const who = document.createElement('div'); who.className = 'who';
-    const av = document.createElement('span'); av.className = 'av';
-    if (r.photo) { const im = document.createElement('img'); im.src = r.photo; im.alt = ''; im.referrerPolicy = 'no-referrer'; im.loading = 'lazy'; av.appendChild(im); }
-    else av.textContent = (r.author || '?').trim().charAt(0).toUpperCase();
-    const meta = document.createElement('span'); meta.style.minWidth = 0;
-    const nm = document.createElement('b');
-    if (r.url) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = r.author || 'Client'; nm.appendChild(a); } else nm.textContent = r.author || 'Client';
-    meta.appendChild(nm);
-    if (r.when) { const sm = document.createElement('small'); sm.textContent = r.when; meta.appendChild(sm); }
-    who.append(av, meta);
-    const st = document.createElement('span'); st.className = 'stars'; st.setAttribute('role', 'img'); stars(r.rating || 5, st);
-    const p = document.createElement('p'); p.textContent = r.text;
-    li.append(who, st, p);
-    ul.appendChild(li);
-    requestAnimationFrame(() => { if (p.scrollHeight > p.clientHeight + 2) {
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'more2'; b.textContent = 'Citește tot';
-      b.addEventListener('click', () => { const o = p.classList.toggle('open'); b.textContent = o ? 'Mai puțin' : 'Citește tot'; }); li.appendChild(b); } });
-    li.classList.add('rv'); li.style.setProperty('--d', (i * .1).toFixed(2) + 's');
-    if (document.documentElement.classList.contains('js')) { li.style.opacity = 0; requestAnimationFrame(() => { li.style.opacity = ''; li.classList.add('in'); }); }
-  });
-  if (!ul.children.length) return;
-  $('#revEmpty').hidden = true; $('#revAttr').hidden = false;
-  if (summary && summary.value) {
-    $('#revSum').hidden = false;
-    $('#revAvg').textContent = Number(summary.value).toFixed(1).replace('.', ',');
-    stars(summary.value, $('#revStars'));
-    $('#revCnt').textContent = summary.count ? 'din ' + summary.count + ' recenzii Google' : 'pe Google';
-  }
-  if (!fromGoogle) $('#revAttr').textContent = 'Recenzii de pe Google Maps.';
-}
-async function loadReviews() {
-  if (C.googleKey) {
-    try {
-      const r = await fetch('https://places.googleapis.com/v1/places/' + C.placeId + '?languageCode=ro', {
-        headers: { 'X-Goog-Api-Key': C.googleKey, 'X-Goog-FieldMask': 'rating,userRatingCount,reviews' } });
-      if (!r.ok) throw new Error(r.status);
-      const d = await r.json();
-      const list = (d.reviews || []).map(x => ({
-        author: x.authorAttribution && x.authorAttribution.displayName, url: x.authorAttribution && x.authorAttribution.uri,
-        photo: x.authorAttribution && x.authorAttribution.photoUri, rating: x.rating, when: x.relativePublishTimeDescription,
-        text: (x.text && x.text.text) || (x.originalText && x.originalText.text) || '' }));
-      renderReviews(list, { value: d.rating, count: d.userRatingCount }, true);
-      return;
-    } catch (e) { /* cade pe lista manuală sau pe butoanele către Google */ }
-  }
-  if (C.reviews && C.reviews.length) renderReviews(C.reviews, C.rating, false);
-}
-loadReviews();
 })();
 </script>
 </body></html>
